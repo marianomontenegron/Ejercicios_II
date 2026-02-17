@@ -1,5 +1,14 @@
-def ejercicio_2():
-    import math
-    r = int(input("Ingresa r: "))
-    c = 2*math.pi*r
-    print("c = ",round(c,2))
+import math
+class Ejercicio2():
+    def __init__(self):
+        self.r = 0
+        self.c = 0
+        
+    def leerDatos(self):
+        self.r = int(input("Ingresa r: "))
+        
+    def realizarCalculo(self):
+        self.c = 2*math.pi*self.r
+
+    def mostrarresultado(self):   
+        print("c = ",round(self.c,2))
